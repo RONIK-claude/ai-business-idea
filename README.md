@@ -80,7 +80,9 @@ Offering services like:
 ---
 
 ## 🎯 Goal
-To build AI-based income streams and help others use AI for practical purposes.
+To build AI-based income streams and help others use AI for practical purposes
+
+
 
 ---
 
@@ -88,3 +90,5 @@ To build AI-based income streams and help others use AI for practical purposes.
 - Test 1–2 ideas  
 - Start freelancing  
 - Build small online business using AI tools
+
+
